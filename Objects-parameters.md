@@ -1,0 +1,24 @@
+# UML
+
+![](https://ibb.co/jfyzmyg)
+
+
+## Object Structure
+
+
+* **Nodes**: All node have as parameter :
+> 1. An id of type int. 
+> 2. A pos that is a Tuple that contain the coordinate of the point with 3 floats.
+> 3. A dictionary other_to_me that represent the other nodes that have a directed edge to it(the node) , the key is the source node and the value a tuple (id,weight).
+> 4. A dictionary me_to_other that represent all the destination of the directed edge from the node , the key is the destination node and the value a tuple (id,weight).
+Note: the constructor get as input only the id and the Tuple of float.
+
+* **DiGraph**: All Digraph have as parameter:
+> 1. A dictionary NodesMap that represent all the node in the graph with key id and the value the object node.
+> 2. An integer that represent the numbers of nodes 
+> 3. An integer that represent the numbers of edges 
+> 4. An integer that represent the numbers of modification that occur in the graph 
+
+* **GraphAlgo**: All the GraphAlgo have as parameter:
+> 1. An object of type DiGraph that represent the graph
+
