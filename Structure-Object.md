@@ -2,7 +2,7 @@
 
 [![umlEx3.jpg](https://i.postimg.cc/02RPZgdM/umlEx3.jpg)](https://postimg.cc/rzJBFPHM)
 
-## Object Structure
+## Object Parameters
 
 
 * **Nodes**: All node have as parameter :
