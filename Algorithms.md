@@ -2,6 +2,8 @@
 
 
 ## CenterPoint
+   If the graph is not connected return -1.
+
    we put in list of max shortest_path of each node in the graph
    and take the minimum_path in the list.
    Return the ID to which the path belongs,minimum_path weight
