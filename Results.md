@@ -2,9 +2,9 @@ We compare the results from the implementation in java and python .The algorithm
 
 ### The results from the previous assignment:
 
-* Graph size--|---center--|-shortestPath--|-load---|-save
-* 1000--------|--23.572s--|-7.22s (20,50)-|539ms---|127ms
-* 10 000------|--timeout--|-7.99s (20,50)-|1.431s--|1.45s
+* Graph size--|---center--|-shortestPath--|-load------|-save
+* 1000--------|--23.572s--|-7.22s (20,50)-|539ms-----|127ms
+* 10 000------|--timeout--|-7.99s (20,50)-|1.431s-----|1.45s
 * 100 000-----|--timeout--|-11min21s(20,50)|12.434s|127ms
 
 
