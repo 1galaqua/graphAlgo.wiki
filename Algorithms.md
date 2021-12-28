@@ -1,6 +1,11 @@
 ## TSP
 
 
+## isConnected
+  we make a BFS over all the nodes in the graph if a node was visited his tag will be 1 else 0 , after the BFS if there is one  node with tag = 0 then return false , we after that reverse all the edges of the graph and made another time BFS on it if we get this time a node that was not visited then return false else return true.
+
+
+
 ## CenterPoint
    If the graph is not connected return -1.
 
