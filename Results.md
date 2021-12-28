@@ -2,15 +2,15 @@ We compare the results from the implementation in java and python .The algorithm
 
 ### The results from the previous assignment:
 
-* Graph size--|---center--|-shortestPath----|TSP
-* 1000--------|-23s572ms-|-7s22ms (20,50)-|-not made
-* 10 000------|--timeout--|-7s99ms (20,50)-|-not made
-* 100 000-----|--timeout--|-11min21s(20,50)|-not made
+* Graph size--|---center--|-shortestPath--|-load-|-save
+* 1000--------|--23.572s--|-7.22s (20,50)-|
+* 10 000------|--timeout--|-7.99s (20,50)-|
+* 100 000-----|--timeout--|-11min21s(20,50)|
 
 
 ### the results from this assignment:
 
-* Graph size--|--center--|-shortestPath---|-TSP
-* 1000--------|-23s572ms-|-7s22ms (20,50)-|-not made
-* 10 000------|-timeout--|-7s99ms (20,50)-|-not made
-* 100 000-----|-timeout--|-11min21s(20,50)|-not made
+* Graph size--|--center--|-shortestPath---|load---|save
+* 1000--------|-37.159s-|-0.075s (20,50)--|0.029s-|0.24s
+* 10 000------|-timeout--|-7s99ms (20,50)-|0.380s-|13.089s
+* 100 000-----|-timeout--|-11min21s(20,50)|20.706s|memory error
