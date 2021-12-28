@@ -14,7 +14,7 @@
 > 6. A tag of type integer that is used as a flag for the algorithm to know if the node was visited or not.
 > 7. A prev of type int that is used to recreate the shortest path.
 > 8. dist of type float used also for the algorithm that represent the distance from a source node to it.
-Note: the constructor get as input only the id and the Tuple of float.
+* Note: the constructor get as input only the id and the Tuple of float.
 
 * **DiGraph**: All Digraph have as parameter:
 > 1. A dictionary NodesMap that represent all the node in the graph with key id and the value the object node.
